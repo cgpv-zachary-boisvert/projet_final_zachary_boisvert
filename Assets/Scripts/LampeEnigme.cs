@@ -15,11 +15,17 @@ public class LampeEnigme : MonoBehaviour
 
     private bool allumee = false;
 
+    /// <summary>
+    /// Éteint la lampe au début du jeu.
+    /// </summary>
     void Start()
     {
         Eteindre();
     }
 
+    /// <summary>
+    /// Transmet le choix du joueur à l'énigme et allume la lampe un instant.
+    /// </summary>
     public void Interagir()
     {
         enigme.VerifierLampe(numero);
@@ -27,6 +33,9 @@ public class LampeEnigme : MonoBehaviour
         StartCoroutine(AllumerLumiere());
     }
 
+    /// <summary>
+    /// Allume la lumière pendant une seconde.
+    /// </summary>
     private IEnumerator AllumerLumiere()
     {
         lumiere.enabled = true;
@@ -36,11 +45,17 @@ public class LampeEnigme : MonoBehaviour
         lumiere.enabled = false;
     }
 
+    /// <summary>
+    /// Allume la lumière.
+    /// </summary>
     public void Allumer()
     {
         lumiere.enabled = true;
     }
 
+    /// <summary>
+    /// Éteint la lumière.
+    /// </summary>
     public void Eteindre()
     {
         lumiere.enabled = false;

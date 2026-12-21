@@ -17,6 +17,9 @@ public class Cadenas : MonoBehaviour
     [SerializeField]
     private TMP_Text texteResultat;
 
+    /// <summary>
+    /// Événement déclenché quand le bon code est entré.
+    /// </summary>
     public UnityEvent cadenasReussi;
 
     private int[] chiffres = new int[4];

@@ -18,6 +18,9 @@ public class DeplacementJoueur : MonoBehaviour
 
     private InputAction deplacement;
 
+    /// <summary>
+    /// Vérifie les références et récupère l'action de déplacement.
+    /// </summary>
     void Start()
     {
         rb.GetComponent<Rigidbody>();
@@ -34,6 +37,9 @@ public class DeplacementJoueur : MonoBehaviour
         deplacement = controles.actions["Move"];
     }
 
+    /// <summary>
+    /// Déplace le joueur selon l'orientation de la caméra, au rythme de la physique.
+    /// </summary>
     void FixedUpdate()
     {
         Vector2 mouvement = deplacement.ReadValue<Vector2>();

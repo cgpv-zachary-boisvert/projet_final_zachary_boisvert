@@ -12,6 +12,9 @@ public class InteractionTiroir : MonoBehaviour
 
     private bool ouvert = false;
 
+    /// <summary>
+    /// Ouvre ou ferme le tiroir avec les animations du kit Brick Project Studio.
+    /// </summary>
     public void Interagir()
     {
         if (ouvert == false)

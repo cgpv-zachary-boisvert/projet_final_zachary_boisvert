@@ -2,6 +2,9 @@ namespace EtatsCadenas
 {
     public class EtatSaisieCode : EtatCadenas
     {
+        /// <summary>
+        /// Ouvre l'interface et bloque la caméra et le déplacement.
+        /// </summary>
         public override void OnEntrer(Cadenas cadenas)
         {
             cadenas.canvasCadenas.SetActive(true);
@@ -11,6 +14,9 @@ namespace EtatsCadenas
             cadenas.scriptDeplacement.enabled = false;
         }
 
+        /// <summary>
+        /// Passe à l'état déverrouillé si le code est bon, ou revient à l'état verrouillé si le joueur ferme.
+        /// </summary>
         public override EtatCadenas OnExecuter(Cadenas cadenas)
         {
             if (cadenas.CodeCorrect)
@@ -26,6 +32,9 @@ namespace EtatsCadenas
             return this;
         }
 
+        /// <summary>
+        /// Ferme l'interface et réactive la caméra et le déplacement.
+        /// </summary>
         public override void OnSortir(Cadenas cadenas)
         {
             cadenas.canvasCadenas.SetActive(false);
