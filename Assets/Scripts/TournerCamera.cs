@@ -10,17 +10,31 @@ public class TournerCamera : MonoBehaviour
     public float sensitivity = 0.1f;
 
     private float rotationX;
-
-    private float rotationY;
+   private float rotationY;
 
     [SerializeField]
     private InputActionReference regarder;
 
+    /// <summary>
+    /// Verrouille et cache le cursor
+    /// </summary>
+    private void Start()
+    {
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+    }
+
+    /// <summary>
+    /// Active l'action de regarder
+    /// </summary>
     private void OnEnable()
     {
         regarder.action.Enable();
     }
 
+    /// <summary>
+    /// Désactive l'action de regarder
+    /// </summary>
     private void OnDisable()
     {
         regarder.action.Disable();
@@ -31,6 +45,9 @@ public class TournerCamera : MonoBehaviour
         DeplacementCamera();
     }
 
+    /// <summary>
+    /// Fait tourner la camera
+    /// </summary>
     private void DeplacementCamera()
     {
         Vector2 mouse = regarder.action.ReadValue<Vector2>();
