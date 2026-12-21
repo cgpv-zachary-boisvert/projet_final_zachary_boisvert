@@ -1,3 +1,5 @@
+/** Machine a état fait avec les notes de cours **/
+
 using UnityEngine;
 
 namespace EtatsCadenas

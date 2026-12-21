@@ -1,3 +1,4 @@
+/** Machine a état fait avec les notes de cours **/
 namespace EtatsCadenas
 {
     public abstract class EtatCadenas
